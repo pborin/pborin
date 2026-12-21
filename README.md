@@ -1,10 +1,14 @@
-- 👋 Hi, I’m @pborin. My name is Pedro da Rocha Borin.
-- 👀 I’m interested in molecular biology and bioinformatics
-- 🌱 I’m currently learning bash and RNA-seq
-- 💞️ I’m looking to collaborate on any biological research.
-- 📫 How to reach me: my email is pedrorborin@gmail.com  
+# 👋 Hi, I’m Pedro da Rocha Borin
 
-<!---
-pborin/pborin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I studied Biology and Bioinformatics at Augustana University, with a minor in Mathematics. I’m especially interested in how differences in gene expression can help explain what we observe in living organisms.
+
+For my undergraduate research, I used RNA-seq to compare gene expression in two milkweed species, *Asclepias speciosa* and *Asclepias syriaca*. I work with Python, R, and Bash, and I’m exploring how AI can help me debug code and test my ideas.
+
+## Projects
+
+- 🧬 **[Bioinformatics at Augustana](https://github.com/pborin/BINF3630_SP25)** — My coursework in R, command-line tools, and RNA-seq processing, assembly, and annotation.
+- 🌎 **[Hot in Here](https://github.com/pborin/USA_Temperature)** — A Python project I started in my first computer science class. Click a state, choose two years, and compare historical temperatures across the U.S.
+
+I’d love to collaborate on projects in molecular biology, genomics, or biological data visualization.
+
+📫 [pedrorborin@gmail.com](mailto:pedrorborin@gmail.com)
